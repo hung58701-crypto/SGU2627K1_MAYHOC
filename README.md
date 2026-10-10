@@ -1,9 +1,10 @@
-# SGU2526k1_MAYHOC - Giảng viên: Đỗ Như;  Email: dntai@sgu.edu.vn
+# SGU2526k1_MAYHOC - Giảng viên: Đỗ Như Tài - Email: dntai@sgu.edu.vn
 
 - Họ và Tên: Phạm Minh Hưng
 - MSSV: 3124411119
 - Lớp học DCT124C2
 - Môn học: Máy Học
+- Email: hung58701@gmail.com
 ________________________________________________________
 - ( Tuần 1 ) Lab01: giao vào 8/9/2026 hoàn thành ngày 12/9/2026
 - ( Tuần 2 ) BT nhóm Lab02: hoàn thành 19/9/2026
