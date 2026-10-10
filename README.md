@@ -9,3 +9,5 @@ ________________________________________________________
 - ( Tuần 2 ) BT nhóm Lab02: hoàn thành 19/9/2026
 - ( Tuần 2 ) BT cá nhân hiểu về dữ liệu: hoàn thành 27/9/2026
 - ( Tuần 3 ) BT nhóm Lab03: hoàn thành 3/10/2026
+- ( Tuần 4 ) BT nhóm lab04: hoàn thành 7/10/2026
+- ( Tuần 5 ) BT nhóm lab05 & BT cá nhân Huấn luyện đánh giá mô hình: hoàn thành cả 2 vào 11/10/2026
