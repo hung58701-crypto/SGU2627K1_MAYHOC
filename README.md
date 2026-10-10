@@ -1,4 +1,4 @@
-# SGU2526k1_MAYHOC
+# SGU2526k1_MAYHOC - Giảng viên: Đỗ Như;  Email: dntai@sgu.edu.vn
 
 - Họ và Tên: Phạm Minh Hưng
 - MSSV: 3124411119
