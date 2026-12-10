@@ -13,4 +13,4 @@ ________________________________________________________
 - ( Tuần 4 ) BT nhóm lab04: hoàn thành 7/10/2026
 - ( Tuần 5 ) BT nhóm lab05 & BT cá nhân Huấn luyện đánh giá mô hình: hoàn thành cả 2 vào 11/10/2026
 - ( Tuần 6 ) BT cá nhân Regression : hoàn thành 14/10/2026
-- Các tuần sau bắt đầu làm BT nhóm, các challenge và hoàn thành đồ án cuối kì
+- Các tuần sau bắt đầu làm BT nhóm, các challenge và hoàn thành đồ án cuối kì nên em cập nhật thông tin và file ở github nhóm để lưu giữ minh chứng làm việc nhóm, trong quá trình làm thì khi làm xong em có để 1 số bài tập nhóm lưu trữ ở cả github nhóm và để lưu trữ cả ở github cá nhân
